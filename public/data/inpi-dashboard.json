@@ -1,19 +1,27 @@
 {
-  "generatedAt": "2026-11-18T02:46:02+00:00",
+  "generatedAt": "2026-11-25T03:58:56+00:00",
   "source": {
     "rpiUrl": "https://revistas.inpi.gov.br/rpi/",
     "section": "Secao V - Marcas"
   },
   "statistics": {
-    "totalMatches": 228,
-    "totalRevistas": 25,
-    "totalProcesses": 188,
+    "totalMatches": 234,
+    "totalRevistas": 26,
+    "totalProcesses": 191,
     "latestRevista": {
-      "numero": "2915",
-      "data": "2026-11-17"
+      "numero": "2916",
+      "data": "2026-11-24"
     }
   },
   "revistas": [
+    {
+      "numero": "2916",
+      "data": "2026-11-24",
+      "pdfUrl": "https://revistas.inpi.gov.br/pdf/Marcas2916.pdf",
+      "xmlUrl": "https://revistas.inpi.gov.br/txt/RM2916.zip",
+      "status": "lida",
+      "matchCount": 6
+    },
     {
       "numero": "2915",
       "data": "2026-11-17",
@@ -218,6 +226,338 @@
     }
   ],
   "matches": [
+    {
+      "processo": "939682443",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "J. M. CAVALINI EIRELI",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS024",
+          "nome": "Indeferimento do pedido",
+          "texto": "A marca reproduz ou imita os seguintes registros de terceiros, sendo, portanto, irregistrável de acordo com o inciso XIX do Art. 124 da LPI: Processo 918234123 (Churrasfest) e Processo 913708763 (Ô CHURRAS BBQ FESTIVAL). Art. 124 - Não são registráveis como marca: XIX - reprodução ou imitação, no todo ou em parte, ainda que com acréscimo, de marca alheia registrada, para distinguir ou certificar produto ou serviço idêntico, semelhante ou afim, suscetível de causar confusão ou associação com marca alheia;"
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "41",
+          "status": "Deferida",
+          "especificacao": "Organização e realização de eventos de entretenimento;Planejamento de festas;Promotor de eventos [se artísticos/culturais];Serviços de edição de vídeos para eventos;Serviços de entretenimento;Serviços de técnico de iluminação para eventos;Sonorização de eventos para empresas e similares;"
+        }
+      ],
+      "revista": {
+        "numero": "2916",
+        "data": "2026-11-24"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2916.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2916.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "8b1a5fe1096d4f8d8e45"
+    },
+    {
+      "processo": "939479044",
+      "dataDeposito": "06/06/2025",
+      "dataConcessao": "24/11/2026",
+      "dataVigencia": "24/11/2036",
+      "marca": {
+        "nome": "IJUHY INOX Fábrica de metais",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "DARLAN E SILVA VIEIRA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS158",
+          "nome": "Concessão de registro",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Deferida",
+          "especificacao": "Comércio [através de qualquer meio] de metais comuns e suas ligas;Comércio [através de qualquer meio] de metais em folhas e em pó para pintores, decoradores, impressores e artistas;Comércio [através de qualquer meio] de produtos confeccionados de metais preciosos ou folheados;Franchising [sistema pelo qual empresa detentora de uma marca registrada, processo patenteado de produção ou direitos similares concede a outras empresas licença de utilização dessas marcas ou processos, sob certas condições ? administração de negócios];Gestão de franquia;Licenciamento, compra e venda, leasing de marcas e patentes [intermediação de negócios comerciais];Provimento de mercado on-line para compradores e v…"
+        }
+      ],
+      "revista": {
+        "numero": "2916",
+        "data": "2026-11-24"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2916.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2916.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "52fe6264a6c38fab5551"
+    },
+    {
+      "processo": "939395037",
+      "dataDeposito": "02/06/2025",
+      "dataConcessao": "24/11/2026",
+      "dataVigencia": "24/11/2036",
+      "marca": {
+        "nome": "IJUHY INOX Fábrica de metais",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "DARLAN E SILVA VIEIRA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS158",
+          "nome": "Concessão de registro",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "06",
+          "status": "Deferida",
+          "especificacao": "Abraçadeira de fixação [ferragem];Abraçadeiras de metal;Abraçadeiras de metal para cabos ou tubos;Abraçadeiras para fios, em metal;Aço;Aço de cadinho;Aço doce [ferro doce];Aço estirado;Aço fundido;Aço galvanizado;Aço laminado;Aço não plano;Aço para cimentação;Aço para trilho;Aço plano;Aço rápido;Aço soldado;Aço, bruto ou semitrabalhado;Agulhas para estradas de ferro;Agulhas para linhas férreas;Aldrava de metal para portas;Algemas;Algeroz metálico;Alojamento de metal para animal;Alpaca [liga metálica];Alumínio;Amortecedor para porta [ferragem];Âncoras *;Andaimes de metal;Anéis de cobre;Anéis de metal *;Anéis de parada de metal;Anel de escora em metal;Anel metálico [ferragem];Anilha metálica…"
+        },
+        {
+          "codigo": "06",
+          "status": "Excluída",
+          "especificacao": "Produtos de metais constantes nessa classe;"
+        }
+      ],
+      "revista": {
+        "numero": "2916",
+        "data": "2026-11-24"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2916.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2916.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "c9d80cb4ce1a9429a769"
+    },
+    {
+      "processo": "936113456",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "PAULINO E MARCON COMERCIO E REPRESENTAÇÕES DE MICRONUTRIENTES LTDA",
+          "pais": "BR",
+          "uf": "MS"
+        }
+      ],
+      "procuradores": [
+        "Dannemann, Siemsen, Bigler & Ipanema Moreira, Propriedade Industrial LTDA",
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS400",
+          "nome": "Notificação de instauração de processo de nulidade a requerimento",
+          "texto": "Dannemann, Siemsen, Bigler & Ipanema Moreira, Propriedade Industrial LTDA"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2916",
+        "data": "2026-11-24"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2916.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2916.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "e32cedc595605294d01e"
+    },
+    {
+      "processo": "930597419",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "NINTEC DESENVOLVIMENTO LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS270",
+          "nome": "Deferimento da petição",
+          "texto": "Luiz Fernando Soares Costa"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2916",
+        "data": "2026-11-24"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2916.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2916.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "despacho",
+            "procurador"
+          ]
+        }
+      ],
+      "id": "aed43e93519cb0be25df"
+    },
+    {
+      "processo": "930596838",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "NINTEC DESENVOLVIMENTO LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS270",
+          "nome": "Deferimento da petição",
+          "texto": "Luiz Fernando Soares Costa"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2916",
+        "data": "2026-11-24"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2916.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2916.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "despacho",
+            "procurador"
+          ]
+        }
+      ],
+      "id": "cf4397ca121e75a18647"
+    },
     {
       "processo": "945665857",
       "dataDeposito": "23/10/2026",
@@ -13028,9 +13368,9 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-11-18T02:46:02+00:00",
+    "startedAt": "2026-11-25T03:58:56+00:00",
     "scannedRevistas": 1,
-    "newMatchesThisRun": 17,
+    "newMatchesThisRun": 6,
     "pendingNotifications": 6,
     "notificationMonitorIds": [
       "adv-ricardo-de-luca-rossetto"
