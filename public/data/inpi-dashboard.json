@@ -1,19 +1,27 @@
 {
-  "generatedAt": "2026-11-25T03:58:56+00:00",
+  "generatedAt": "2026-12-09T05:21:47+00:00",
   "source": {
     "rpiUrl": "https://revistas.inpi.gov.br/rpi/",
     "section": "Secao V - Marcas"
   },
   "statistics": {
-    "totalMatches": 234,
-    "totalRevistas": 26,
-    "totalProcesses": 191,
+    "totalMatches": 238,
+    "totalRevistas": 27,
+    "totalProcesses": 195,
     "latestRevista": {
-      "numero": "2916",
-      "data": "2026-11-24"
+      "numero": "2918",
+      "data": "2026-12-08"
     }
   },
   "revistas": [
+    {
+      "numero": "2918",
+      "data": "2026-12-08",
+      "pdfUrl": "https://revistas.inpi.gov.br/pdf/Marcas2918.pdf",
+      "xmlUrl": "https://revistas.inpi.gov.br/txt/RM2918.zip",
+      "status": "lida",
+      "matchCount": 4
+    },
     {
       "numero": "2916",
       "data": "2026-11-24",
@@ -226,6 +234,234 @@
     }
   ],
   "matches": [
+    {
+      "processo": "939904322",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "RODITEC INVESTIMENTOS E AQUISIÇÕES LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "36",
+          "status": "Deferida",
+          "especificacao": "Gestão de capitais e investimentos; Administração de bens, investimentos de terceiros e próprios.;"
+        }
+      ],
+      "revista": {
+        "numero": "2918",
+        "data": "2026-12-08"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2918.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2918.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "8b5ddb2bfc0c726657ec"
+    },
+    {
+      "processo": "939904101",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "BESMART CONTROLADORIA E INVESTIMENTOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "36",
+          "status": "Deferida",
+          "especificacao": "Gestão de capitais e investimentos; Administração de bens e investimentos de terceiros e próprios;"
+        }
+      ],
+      "revista": {
+        "numero": "2918",
+        "data": "2026-12-08"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2918.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2918.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "95a8187a8e7faf50ddda"
+    },
+    {
+      "processo": "939807335",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "LUCAS ROSA RODRIGUES",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS024",
+          "nome": "Indeferimento do pedido",
+          "texto": "A marca reproduz ou imita os seguintes registros de terceiros, sendo, portanto, irregistrável de acordo com o inciso XIX do Art. 124 da LPI: Processo 915236770 (L.R. MÓVEIS). Art. 124 - Não são registráveis como marca: XIX - reprodução ou imitação, no todo ou em parte, ainda que com acréscimo, de marca alheia registrada, para distinguir ou certificar produto ou serviço idêntico, semelhante ou afim, suscetível de causar confusão ou associação com marca alheia;"
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "20",
+          "status": "Deferida",
+          "especificacao": "Ferrolhos não metálicos;moveis de madeira, acessórios em madeira, tabuas para churrasco, mesas, portas, suportes, painel para tv, bancos em madeira.;"
+        }
+      ],
+      "revista": {
+        "numero": "2918",
+        "data": "2026-12-08"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2918.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2918.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "f934927f49f8d0b60db1"
+    },
+    {
+      "processo": "939667266",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "FABRICIO ALVES DA SILVA PAULINO ME",
+          "pais": "BR",
+          "uf": "MS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "39",
+          "status": "Deferida",
+          "especificacao": "Armazenagem;Armazenagem de mercadorias;Distribuição de mercadorias para terceiros [transporte];Embalagem de mercadorias;Empacotamento de mercadorias para fins de transporte;Frete [transporte de mercadorias];Transporte;"
+        }
+      ],
+      "revista": {
+        "numero": "2918",
+        "data": "2026-12-08"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2918.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2918.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "2908b7ee075a9f1be41b"
+    },
     {
       "processo": "939682443",
       "dataDeposito": "",
@@ -13368,9 +13604,9 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-11-25T03:58:56+00:00",
+    "startedAt": "2026-12-09T05:21:47+00:00",
     "scannedRevistas": 1,
-    "newMatchesThisRun": 6,
+    "newMatchesThisRun": 4,
     "pendingNotifications": 6,
     "notificationMonitorIds": [
       "adv-ricardo-de-luca-rossetto"
