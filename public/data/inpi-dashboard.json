@@ -1,19 +1,27 @@
 {
-  "generatedAt": "2026-12-09T05:21:47+00:00",
+  "generatedAt": "2026-12-16T09:26:55+00:00",
   "source": {
     "rpiUrl": "https://revistas.inpi.gov.br/rpi/",
     "section": "Secao V - Marcas"
   },
   "statistics": {
-    "totalMatches": 238,
-    "totalRevistas": 27,
-    "totalProcesses": 195,
+    "totalMatches": 245,
+    "totalRevistas": 28,
+    "totalProcesses": 202,
     "latestRevista": {
-      "numero": "2918",
-      "data": "2026-12-08"
+      "numero": "2919",
+      "data": "2026-12-15"
     }
   },
   "revistas": [
+    {
+      "numero": "2919",
+      "data": "2026-12-15",
+      "pdfUrl": "https://revistas.inpi.gov.br/pdf/Marcas2919.pdf",
+      "xmlUrl": "https://revistas.inpi.gov.br/txt/RM2919.zip",
+      "status": "lida",
+      "matchCount": 7
+    },
     {
       "numero": "2918",
       "data": "2026-12-08",
@@ -234,6 +242,405 @@
     }
   ],
   "matches": [
+    {
+      "processo": "946030758",
+      "dataDeposito": "25/11/2026",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "DIVINO MORANGO",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "COMERCIO VAREJISTA DIVINO MORANGO LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS009",
+          "nome": "Publicação de pedido de registro para oposição (exame formal concluído)",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Pendente (com especificação livre)",
+          "especificacao": "Comércio através de qualquer meio de morangos; Comércio através de qualquer meio de produtos a base de morangos; Franquia; Licenciamento; Site.;"
+        }
+      ],
+      "revista": {
+        "numero": "2919",
+        "data": "2026-12-15"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2919.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2919.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "95f833d1ea3954b05c70"
+    },
+    {
+      "processo": "946030707",
+      "dataDeposito": "25/11/2026",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "DIVINO MORANGO",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "COMERCIO VAREJISTA DIVINO MORANGO LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS009",
+          "nome": "Publicação de pedido de registro para oposição (exame formal concluído)",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "29",
+          "status": "Pendente (com especificação livre)",
+          "especificacao": "Morango Geléia de morango Morango congelado Produtos a base de morango;"
+        }
+      ],
+      "revista": {
+        "numero": "2919",
+        "data": "2026-12-15"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2919.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2919.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "d1793666ff01cdaada13"
+    },
+    {
+      "processo": "945978936",
+      "dataDeposito": "19/11/2026",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "JAESCHKE",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "IRMÃOS JAESCHKE & CIA. LTDA.",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS009",
+          "nome": "Publicação de pedido de registro para oposição (exame formal concluído)",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Pendente",
+          "especificacao": "Comércio [através de qualquer meio] de adesivos para papelaria ou para uso doméstico;Comércio [através de qualquer meio] de alimentos para animais;Comércio [através de qualquer meio] de artigos de cama, mesa e banho;Comércio [através de qualquer meio] de produtos alimentícios [carnes vermelhas];Comércio [através de qualquer meio] de utensílios e recipientes para a casa ou a cozinha;Padaria [comércio de biscoitos; sem vistas ao consumo no local];Padaria [comércio de bolos; sem vistas ao consumo no local];Padaria [comércio de carnes frias pré-cozidas, curadas ou defumadas; sem vistas ao consumo no local];Padaria [comércio de doces; sem vistas ao consumo no local];Padaria [comércio de laticíni…"
+        }
+      ],
+      "revista": {
+        "numero": "2919",
+        "data": "2026-12-15"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2919.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2919.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "246873a62c2b097a7f8b"
+    },
+    {
+      "processo": "945978812",
+      "dataDeposito": "19/11/2026",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "JAESCHKE",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "IRMÃOS JAESCHKE & CIA. LTDA.",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS009",
+          "nome": "Publicação de pedido de registro para oposição (exame formal concluído)",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "39",
+          "status": "Pendente",
+          "especificacao": "Distribuição de mercadorias para terceiros [transporte];Embalagem de mercadorias;Logística de distribuição para terceiros [armazenagem e transporte];Transporte;"
+        }
+      ],
+      "revista": {
+        "numero": "2919",
+        "data": "2026-12-15"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2919.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2919.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "f27dc7eb2e5ab219b8ef"
+    },
+    {
+      "processo": "945844344",
+      "dataDeposito": "09/11/2026",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "STARK GUINDASTES",
+        "apresentacao": "Nominativa",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "STARK INDUSTRIAL LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS009",
+          "nome": "Publicação de pedido de registro para oposição (exame formal concluído)",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Pendente (com especificação livre)",
+          "especificacao": "Comércio [através de qualquer meio] de guindastes, guindautos e munck. Importação e exportação.;"
+        }
+      ],
+      "revista": {
+        "numero": "2919",
+        "data": "2026-12-15"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2919.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2919.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "312f008c2d7309ab19df"
+    },
+    {
+      "processo": "939978520",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "CARLOS EDUARDO BRAGA PIRES",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "40",
+          "status": "Deferida",
+          "especificacao": "Beneficiamento de alimentos;Beneficiamento de cereal;Ferramentaria [transformação, tratamento ou beneficiamento];BENIFICIAMENTO DE CEREAIS, BENIFICIAMENTO E TRATAMENTO DE SEMENTES, GRAOS, BENIFICIAMENTO DE ALIMENTOS, PRESTAÇÃO DE SERVICO DE RECEBIMENTO PARA BENIFICIAMENTO.;"
+        }
+      ],
+      "revista": {
+        "numero": "2919",
+        "data": "2026-12-15"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2919.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2919.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "d04e515161a7b4999527"
+    },
+    {
+      "processo": "939978490",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "CARLOS EDUARDO BRAGA PIRES",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "31",
+          "status": "Deferida",
+          "especificacao": "Grãos [sementes];Sementes para plantio;SEMENTES PARA PLANTIO GRAOS CEREAIS, PRODUTOS AGRICOLAS, HORTICULAS, FLORESTAIS, GRAOS E SEMENTES CRUS E NÃO PROCESSADOS, CEREAIS EM GRAO, SUB PRODUTO DO PROCESSAMENTO DE CEREAIS, PARA CONSUMO. SEMENTES;"
+        }
+      ],
+      "revista": {
+        "numero": "2919",
+        "data": "2026-12-15"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2919.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2919.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "b32775cf0ed0f9c5c8ff"
+    },
     {
       "processo": "939904322",
       "dataDeposito": "",
@@ -13604,9 +14011,9 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-09T05:21:47+00:00",
+    "startedAt": "2026-12-16T09:26:55+00:00",
     "scannedRevistas": 1,
-    "newMatchesThisRun": 4,
+    "newMatchesThisRun": 7,
     "pendingNotifications": 6,
     "notificationMonitorIds": [
       "adv-ricardo-de-luca-rossetto"
