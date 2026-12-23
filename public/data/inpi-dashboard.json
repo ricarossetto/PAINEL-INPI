@@ -1,19 +1,27 @@
 {
-  "generatedAt": "2026-12-16T09:26:55+00:00",
+  "generatedAt": "2026-12-23T01:06:41+00:00",
   "source": {
     "rpiUrl": "https://revistas.inpi.gov.br/rpi/",
     "section": "Secao V - Marcas"
   },
   "statistics": {
-    "totalMatches": 245,
-    "totalRevistas": 28,
-    "totalProcesses": 202,
+    "totalMatches": 262,
+    "totalRevistas": 29,
+    "totalProcesses": 214,
     "latestRevista": {
-      "numero": "2919",
-      "data": "2026-12-15"
+      "numero": "2920",
+      "data": "2026-12-22"
     }
   },
   "revistas": [
+    {
+      "numero": "2920",
+      "data": "2026-12-22",
+      "pdfUrl": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+      "xmlUrl": "https://revistas.inpi.gov.br/txt/RM2920.zip",
+      "status": "lida",
+      "matchCount": 17
+    },
     {
       "numero": "2919",
       "data": "2026-12-15",
@@ -242,6 +250,934 @@
     }
   ],
   "matches": [
+    {
+      "processo": "944458416",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "DUBAI INDUSTRIA E COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS423",
+          "nome": "Notificação de oposição",
+          "texto": "850260548856 de 21/10/2026"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "eee32fbe3995e094d0a2"
+    },
+    {
+      "processo": "944458254",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "DUBAI INDUSTRIA E COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS423",
+          "nome": "Notificação de oposição",
+          "texto": "850260548821 de 21/10/2026"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "8d1e1e2d6047a3e82312"
+    },
+    {
+      "processo": "944457762",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "DUBAI INDUSTRIA E COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS423",
+          "nome": "Notificação de oposição",
+          "texto": "850260548756 de 21/10/2026"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "af558dd43f6f47bd0d35"
+    },
+    {
+      "processo": "944457614",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "DUBAI INDUSTRIA E COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS423",
+          "nome": "Notificação de oposição",
+          "texto": "850260548689 de 21/10/2026"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "e29c5baf3c50dff9378e"
+    },
+    {
+      "processo": "944457410",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "DUBAI INDUSTRIA E COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS423",
+          "nome": "Notificação de oposição",
+          "texto": "850260548537 de 21/10/2026"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "c90946c00723725e970a"
+    },
+    {
+      "processo": "944457088",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "DUBAI INDUSTRIA E COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS423",
+          "nome": "Notificação de oposição",
+          "texto": "850260548474 de 21/10/2026"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "ac67920c1443a441ad52"
+    },
+    {
+      "processo": "944456600",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "DUBAI INDUSTRIA E COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS423",
+          "nome": "Notificação de oposição",
+          "texto": "850260541927 de 16/10/2026 e 850260548408 de 21/10/2026"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "8abeb769802e27c861a7"
+    },
+    {
+      "processo": "943193346",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "VITAL SEG SERVIÇOS DE ELABORAÇÃO DE PROGRAMAS DE SAUDE OCUPACIONAL LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "45",
+          "status": "Pendente",
+          "especificacao": "Adequação de ambiente à norma relacionada à insalubridade [implementação de norma e procedimento relativo à segurança do trabalho];Assessoria, consultoria e informações sobre segurança no trabalho;Consultoria em segurança do trabalho;Consultoria em segurança ocupacional;Projeto na área de segurança do trabalho;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "374e4d118448fd5dbefe"
+    },
+    {
+      "processo": "943193192",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "VITAL SEG SERVIÇOS DE ELABORAÇÃO DE PROGRAMAS DE SAUDE OCUPACIONAL LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "44",
+          "status": "Pendente",
+          "especificacao": "Aconselhamento em questões de saúde;Assessoria, consultoria e informação no campo da saúde e da medicina;Assistência médica;Consultas médicas [serviços médicos];Serviços de clínica médica;Serviços de saúde;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "84e0d0595c8ecc4b33e7"
+    },
+    {
+      "processo": "940048604",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "DAIANA MARIELE ALLES",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Nícolas Fernando Barbosa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "41",
+          "status": "Deferida",
+          "especificacao": "Agência fotográfica;Fotografia;Serviços de imagens fotográficas por drone;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-nicolas-fernando-barbosa",
+          "label": "Nícolas Fernando Barbosa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Nicolas Fernando Barbosa",
+            "Nícolas Fernando Barbosa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "0f2093921ac94067088e"
+    },
+    {
+      "processo": "940032449",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "GH INFRAESTRUTURA E CONSTRUCOES LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "37",
+          "status": "Deferida",
+          "especificacao": "Construção e reparação de obra civil;Aplicação de concreto;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "ca033d156172b972e505"
+    },
+    {
+      "processo": "940031396",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "GH INFRAESTRUTURA E CONSTRUCOES LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Deferida",
+          "especificacao": "Comércio [através de qualquer meio] de concreto;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "b6d8fc80fe028b764a45"
+    },
+    {
+      "processo": "940031124",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "GH INFRAESTRUTURA E CONSTRUCOES LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "19",
+          "status": "Deferida",
+          "especificacao": "Concreto;Concreto armado;Elementos de concreto para construção;Fibra sintética para concreto;Manilha [tubo] de concreto;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "ed0b65d04db4be954d4b"
+    },
+    {
+      "processo": "939904322",
+      "dataDeposito": "08/07/2025",
+      "dataConcessao": "22/12/2026",
+      "dataVigencia": "22/12/2036",
+      "marca": {
+        "nome": "QUALYAGRO",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "RODITEC INVESTIMENTOS E AQUISIÇÕES LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS158",
+          "nome": "Concessão de registro",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "36",
+          "status": "Deferida",
+          "especificacao": "Gestão de capitais e investimentos; Administração de bens, investimentos de terceiros e próprios.;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "2c17fcd906a1c84bb1e2"
+    },
+    {
+      "processo": "939904101",
+      "dataDeposito": "08/07/2025",
+      "dataConcessao": "22/12/2026",
+      "dataVigencia": "22/12/2036",
+      "marca": {
+        "nome": "AEROGRÃO",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "BESMART CONTROLADORIA E INVESTIMENTOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS158",
+          "nome": "Concessão de registro",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "36",
+          "status": "Deferida",
+          "especificacao": "Gestão de capitais e investimentos; Administração de bens e investimentos de terceiros e próprios;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "e7b4b4a08d2e9761cd03"
+    },
+    {
+      "processo": "939667266",
+      "dataDeposito": "20/06/2025",
+      "dataConcessao": "22/12/2026",
+      "dataVigencia": "22/12/2036",
+      "marca": {
+        "nome": "CROPVALLEY Soluções Inteligentes",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "FABRICIO ALVES DA SILVA PAULINO ME",
+          "pais": "BR",
+          "uf": "MS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS158",
+          "nome": "Concessão de registro",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "39",
+          "status": "Deferida",
+          "especificacao": "Armazenagem;Armazenagem de mercadorias;Distribuição de mercadorias para terceiros [transporte];Embalagem de mercadorias;Empacotamento de mercadorias para fins de transporte;Frete [transporte de mercadorias];Transporte;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "d3d1b05d533e171799e4"
+    },
+    {
+      "processo": "932834469",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "FLAVIA CRISTIANE DOS SANTOS",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Pendente (com especificação livre)",
+          "especificacao": "Assessoria, consultoria e informação ao consumidor sobre produtos e respectivos preços, através de websites, em conexão com comércio realizado pela internet;Franchising [sistema pelo qual empresa detentora de uma marca registrada, processo patenteado de produção ou direitos similares concede a outras empresas licença de utilização dessas marcas ou processos, sob certas condições ? administração de negócios];Gestão de franquia;Licenciamento, compra e venda, leasing de marcas e patentes [intermediação de negócios comerciais];Representação comercial;Comércio através de qualquer meio de produtos alimenticios.;"
+        }
+      ],
+      "revista": {
+        "numero": "2920",
+        "data": "2026-12-22"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2920.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2920.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "9c8e491188795b3dc80d"
+    },
     {
       "processo": "946030758",
       "dataDeposito": "25/11/2026",
@@ -14011,9 +14947,9 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-16T09:26:55+00:00",
+    "startedAt": "2026-12-23T01:06:41+00:00",
     "scannedRevistas": 1,
-    "newMatchesThisRun": 7,
+    "newMatchesThisRun": 17,
     "pendingNotifications": 6,
     "notificationMonitorIds": [
       "adv-ricardo-de-luca-rossetto"
