@@ -1,19 +1,27 @@
 {
-  "generatedAt": "2026-12-23T01:06:41+00:00",
+  "generatedAt": "2026-12-30T01:47:19+00:00",
   "source": {
     "rpiUrl": "https://revistas.inpi.gov.br/rpi/",
     "section": "Secao V - Marcas"
   },
   "statistics": {
-    "totalMatches": 262,
-    "totalRevistas": 29,
-    "totalProcesses": 214,
+    "totalMatches": 278,
+    "totalRevistas": 30,
+    "totalProcesses": 224,
     "latestRevista": {
-      "numero": "2920",
-      "data": "2026-12-22"
+      "numero": "2921",
+      "data": "2026-12-29"
     }
   },
   "revistas": [
+    {
+      "numero": "2921",
+      "data": "2026-12-29",
+      "pdfUrl": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+      "xmlUrl": "https://revistas.inpi.gov.br/txt/RM2921.zip",
+      "status": "lida",
+      "matchCount": 16
+    },
     {
       "numero": "2920",
       "data": "2026-12-22",
@@ -250,6 +258,883 @@
     }
   ],
   "matches": [
+    {
+      "processo": "946188971",
+      "dataDeposito": "08/12/2026",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "GRATEN",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "GRATEN MODA E ACESSORIOS LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS009",
+          "nome": "Publicação de pedido de registro para oposição (exame formal concluído)",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Pendente",
+          "especificacao": "Comércio [através de qualquer meio] de artigos do vestuário;Gestão de franquia para terceiros;Licenciamento, compra e venda, leasing de marcas e patentes [intermediação de negócios comerciais];Provimento de informações de negócios através de um website;Representação comercial de produtos ou serviços de terceiros;Serviços de agências de importação-exportação;"
+        }
+      ],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "4ad09ed38a4329c7f786"
+    },
+    {
+      "processo": "946094551",
+      "dataDeposito": "30/11/2026",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "LATITUDE 28 azeite de oliva",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "MARCELO RAHMEIER",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS009",
+          "nome": "Publicação de pedido de registro para oposição (exame formal concluído)",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Pendente (com especificação livre)",
+          "especificacao": "Provimento de informações de negócios através de um website;Comércio através de qualquer meio de azeite de oliva. Representação comercial de azeite de oliva. Importação e exportação de azeite de oliva. Franquia. Licenciamento.;"
+        }
+      ],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "c626b457c3f3718d7715"
+    },
+    {
+      "processo": "946094438",
+      "dataDeposito": "30/11/2026",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "LATITUDE 28 azeite de oliva",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "MARCELO RAHMEIER",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS009",
+          "nome": "Publicação de pedido de registro para oposição (exame formal concluído)",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "29",
+          "status": "Pendente",
+          "especificacao": "Azeite de oliva extra virgem para uso alimentar;Azeite de oliva para uso alimentar;Gorduras comestíveis;"
+        }
+      ],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "efc429a337e646c65d0e"
+    },
+    {
+      "processo": "940159996",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "NEIVA MARIA AMES HENKES & CIA LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "37",
+          "status": "Deferida",
+          "especificacao": "Manutenção e reparo de bicicletas; Instalação de aperfeiçoamento em bicicletas;"
+        }
+      ],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "829f0879fb2f2804b312"
+    },
+    {
+      "processo": "940159880",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "NEIVA MARIA AMES HENKES & CIA LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS024",
+          "nome": "Indeferimento do pedido",
+          "texto": "A marca reproduz ou imita os seguintes registros de terceiros, sendo, portanto, irregistrável de acordo com o inciso XIX do Art. 124 da LPI: Processo 939871394 (PINDORAMAVISTA). Art. 124 - Não são registráveis como marca: XIX - reprodução ou imitação, no todo ou em parte, ainda que com acréscimo, de marca alheia registrada, para distinguir ou certificar produto ou serviço idêntico, semelhante ou afim, suscetível de causar confusão ou associação com marca alheia;"
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Deferida",
+          "especificacao": "Assessoria, consultoria e informação ao consumidor sobre produtos e respectivos preços, através de websites, em conexão com comércio realizado pela internet;Gestão de franquia;Licenciamento, compra e venda, leasing de marcas e patentes [intermediação de negócios comerciais];Provimento de mercado on-line para compradores e vendedores de produtos e serviços [marketplace];Comércio [através de qualquer meio] de aparelhos de locomoção por terra, por ar ou por água;Comércio [através de qualquer meio] de artigos do vestuário;Comércio [através de qualquer meio] de artigos para prática de esportes;Comércio [através de qualquer meio] de ferramentas manuais;Comércio [através de qualquer meio] de lubri…"
+        }
+      ],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "38a4b1985e111f64b015"
+    },
+    {
+      "processo": "940159694",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "NEIVA MARIA AMES HENKES & CIA LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS029",
+          "nome": "Deferimento do pedido",
+          "texto": "Os itens \"Aros de roda de bicicleta; Bicicletas*; Bombas para pneus de bicicletas; Câmaras de ar para pneu de bicicletas; Coberturas de selim para bicicletas;Coroas [engrenagem] para bicicletas;Correntes de bicicletas;Eixos para rodas de bicicletas;Freios de bicicleta;Guidões de bicicleta;Manivelas para bicicletas;Passador de marchas para bicicleta;Pedais de bicicletas;Pedivela para bicicleta;Pneus de bicicleta;Quadros de bicicletas [chassi];Raios de rodas de bicicleta;Rodas de bicicletas;Selins de bicicleta\" foram excluídos para evitar a dualidade de produtos na especificação."
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "12",
+          "status": "Deferida",
+          "especificacao": "Alforjes adaptados para bicicletas;Aros de roda de bicicleta;Baús para bicicletas;Bicicleta a motor;Bicicletas elétricas;Bicicletas tipo patinete;Bicicletas*;Bombas para pneus de bicicletas;Câmaras de ar para pneu de bicicletas;Campainhas de bicicletas;Cestas adaptadas para bicicletas;Coberturas de selim para bicicletas;Coroas [engrenagem] para bicicletas;Correntes de bicicletas;Eixos para rodas de bicicletas;Estribos de bicicleta;Freios de bicicleta;Guidões de bicicleta;Manivelas para bicicletas;Motores para bicicletas;Passador de marchas para bicicleta;Pedais de bicicletas;Pedivela para bicicleta;Pneus de bicicleta;Porta-bicicleta para veículo;Quadros de bicicletas [chassi];Raios de rodas…"
+        },
+        {
+          "codigo": "12",
+          "status": "Excluída",
+          "especificacao": "Aros de roda de bicicleta; Bicicletas*; Bombas para pneus de bicicletas; Câmaras de ar para pneu de bicicletas; Coberturas de selim para bicicletas;Coroas [engrenagem] para bicicletas;Correntes de bicicletas;Eixos para rodas de bicicletas;Freios de bicicleta;Guidões de bicicleta;Manivelas para bicicletas;Passador de marchas para bicicleta;Pedais de bicicletas;Pedivela para bicicleta;Pneus de bicicleta;Quadros de bicicletas [chassi];Raios de rodas de bicicleta;Rodas de bicicletas;Selins de bicicleta;"
+        }
+      ],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "a73d17731f047be793fb"
+    },
+    {
+      "processo": "939978520",
+      "dataDeposito": "14/07/2025",
+      "dataConcessao": "29/12/2026",
+      "dataVigencia": "29/12/2036",
+      "marca": {
+        "nome": "CERNE SEMENTES",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "CARLOS EDUARDO BRAGA PIRES",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS158",
+          "nome": "Concessão de registro",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "40",
+          "status": "Deferida",
+          "especificacao": "Beneficiamento de alimentos;Beneficiamento de cereal;Ferramentaria [transformação, tratamento ou beneficiamento];BENIFICIAMENTO DE CEREAIS, BENIFICIAMENTO E TRATAMENTO DE SEMENTES, GRAOS, BENIFICIAMENTO DE ALIMENTOS, PRESTAÇÃO DE SERVICO DE RECEBIMENTO PARA BENIFICIAMENTO.;"
+        }
+      ],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "71f83a11315e0833b2c1"
+    },
+    {
+      "processo": "939978490",
+      "dataDeposito": "14/07/2025",
+      "dataConcessao": "29/12/2026",
+      "dataVigencia": "29/12/2036",
+      "marca": {
+        "nome": "CERNE SEMENTES",
+        "apresentacao": "Mista",
+        "natureza": "Produtos e/ou Serviço"
+      },
+      "requerentes": [
+        {
+          "nome": "CARLOS EDUARDO BRAGA PIRES",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS158",
+          "nome": "Concessão de registro",
+          "texto": ""
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "31",
+          "status": "Deferida",
+          "especificacao": "Grãos [sementes];Sementes para plantio;SEMENTES PARA PLANTIO GRAOS CEREAIS, PRODUTOS AGRICOLAS, HORTICULAS, FLORESTAIS, GRAOS E SEMENTES CRUS E NÃO PROCESSADOS, CEREAIS EM GRAO, SUB PRODUTO DO PROCESSAMENTO DE CEREAIS, PARA CONSUMO. SEMENTES;"
+        }
+      ],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "c96efe8d007178c0da94"
+    },
+    {
+      "processo": "938699180",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "ELISIANE INES BAZANA RIBEIRO ME",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS360",
+          "nome": "Notificação de recurso",
+          "texto": "Recurso contra o indeferimento. Luiz Fernando Soares Costa"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "despacho",
+            "procurador"
+          ]
+        }
+      ],
+      "id": "99c4aba9f09272614ea0"
+    },
+    {
+      "processo": "938649485",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "BRUNO RAFAEL CASARIN GAI",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "ANEL MARCAS E PATENTES LTDA",
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS400",
+          "nome": "Notificação de instauração de processo de nulidade a requerimento",
+          "texto": "ANEL MARCAS E PATENTES LTDA"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "efe467b0983aae0c707e"
+    },
+    {
+      "processo": "936254432",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "FLORALPHARMA LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS360",
+          "nome": "Notificação de recurso",
+          "texto": "RECURSO CONTRA O INDEFERIMENTO DO PEDIDO DE REGISTRO. Luiz Fernando Soares Costa"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "despacho",
+            "procurador"
+          ]
+        }
+      ],
+      "id": "c56aba88814c0db8de20"
+    },
+    {
+      "processo": "932719422",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS237",
+          "nome": "Recurso provido (decisão reformada para: Deferimento)",
+          "texto": "Luiz Fernando Soares Costa"
+        }
+      ],
+      "classes": [
+        {
+          "codigo": "35",
+          "status": "Deferida",
+          "especificacao": "Assessoria, consultoria e informação ao consumidor sobre produtos e respectivos preços, através de websites, em conexão com comércio realizado pela internet;Consultoria em gestão de negócios;Consultoria em gestão e organização de negócios;Franchising [sistema pelo qual empresa detentora de uma marca registrada, processo patenteado de produção ou direitos similares concede a outras empresas licença de utilização dessas marcas ou processos, sob certas condições ? administração de negócios];Gestão de franquia;Licenciamento, compra e venda, leasing de marcas e patentes [intermediação de negócios comerciais];Serviços de assessoria em gestão de negócios;Consultoria em gestão de pessoal; Recrutame…"
+        }
+      ],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "despacho",
+            "procurador"
+          ]
+        }
+      ],
+      "id": "65a056a2bf73b6591453"
+    },
+    {
+      "processo": "930597419",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "NINTEC DESENVOLVIMENTO LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS360",
+          "nome": "Notificação de recurso",
+          "texto": "RECURSO CONTRA O INDEFERIMENTO DO PEDIDO DE REGISTRO. Luiz Fernando Soares Costa"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "despacho",
+            "procurador"
+          ]
+        }
+      ],
+      "id": "111935e348ceb7f0784c"
+    },
+    {
+      "processo": "930596838",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "NINTEC DESENVOLVIMENTO LTDA",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS360",
+          "nome": "Notificação de recurso",
+          "texto": "RECURSO CONTRA O INDEFERIMENTO DO PEDIDO DE REGISTRO. Luiz Fernando Soares Costa"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "despacho",
+            "procurador"
+          ]
+        }
+      ],
+      "id": "b068101bf10739e36e24"
+    },
+    {
+      "processo": "928083705",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "LEONARDO MARASCA ME",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luís Gustavo Hasse",
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS532",
+          "nome": "Requerimento não provido (mantida a concessão)",
+          "texto": "Luís Gustavo Hasse"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "cccd984ddb7b6727f3c9"
+    },
+    {
+      "processo": "927800950",
+      "dataDeposito": "",
+      "dataConcessao": "",
+      "dataVigencia": "",
+      "marca": {
+        "nome": "",
+        "apresentacao": "",
+        "natureza": ""
+      },
+      "requerentes": [
+        {
+          "nome": "LEONARDO MARASCA ME",
+          "pais": "BR",
+          "uf": "RS"
+        }
+      ],
+      "procuradores": [
+        "Luís Gustavo Hasse",
+        "Luiz Fernando Soares Costa"
+      ],
+      "despachos": [
+        {
+          "codigo": "IPAS532",
+          "nome": "Requerimento não provido (mantida a concessão)",
+          "texto": "Luís Gustavo Hasse"
+        }
+      ],
+      "classes": [],
+      "revista": {
+        "numero": "2921",
+        "data": "2026-12-29"
+      },
+      "links": {
+        "pdf": "https://revistas.inpi.gov.br/pdf/Marcas2921.pdf",
+        "xml": "https://revistas.inpi.gov.br/txt/RM2921.zip"
+      },
+      "monitores": [
+        {
+          "id": "adv-luiz-fernando-soares-costa",
+          "label": "Luiz Fernando Soares Costa",
+          "type": "advogado",
+          "matchedTerms": [
+            "Luiz Fernando Soares Costa"
+          ],
+          "fields": [
+            "procurador"
+          ]
+        }
+      ],
+      "id": "c985fa13b2c3bc2baf88"
+    },
     {
       "processo": "944458416",
       "dataDeposito": "",
@@ -14947,9 +15832,9 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-23T01:06:41+00:00",
+    "startedAt": "2026-12-30T01:47:19+00:00",
     "scannedRevistas": 1,
-    "newMatchesThisRun": 17,
+    "newMatchesThisRun": 16,
     "pendingNotifications": 6,
     "notificationMonitorIds": [
       "adv-ricardo-de-luca-rossetto"
